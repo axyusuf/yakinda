@@ -1,0 +1,29 @@
+# bağımlılıklar ve derleme çıktıları
+node_modules/
+.next/
+out/
+build/
+dist/
+web-build/
+.expo/
+*.tsbuildinfo
+next-env.d.ts
+expo-env.d.ts
+
+# gizli anahtarlar ve yerel veri
+.env
+.env.*
+!.env.example
+.data/
+.vercel/
+
+# yerel araçlar ve loglar
+.tools/
+.playwright-mcp/
+*.log
+.DS_Store
+
+# yalnızca yerelde tutulan asistan notları
+CLAUDE.md
+AGENTS.md
+.claude/

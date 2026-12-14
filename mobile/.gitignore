@@ -1,0 +1,22 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.tools/
+*.log
+.env
+.env.*
+!.env.example
+QR - *.png
+
+# native (prebuild ile üretilir)
+/ios
+/android
+
+.DS_Store
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
