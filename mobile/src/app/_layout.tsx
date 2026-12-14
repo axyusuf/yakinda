@@ -7,8 +7,8 @@ import { Loading, Screen } from "@/components/ui";
 import { C } from "@/components/theme";
 
 /**
- * Oturum yönlendirmesi: girişsiz kullanıcı /giris'e, girişli kullanıcı /giris'ten ana ekrana.
- * Not: Stack.Protected web'de girişten sonra ana ekranı odaksız (donmuş) bırakıyordu; effect'ler çalışmıyordu.
+ * Oturum yönlendirmesi tek yerde: girişsiz kullanıcı /giris'e, girişli kullanıcı /giris'ten ana ekrana.
+ * Ekranlar ayrıca `user` yokken istek atmaz (yönlendirme sürerken boşuna 401 almamak için).
  */
 function useAuthRedirect(ready: boolean, signedIn: boolean) {
   const segments = useSegments();
